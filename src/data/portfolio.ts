@@ -254,6 +254,6 @@ export const projects: Project[] = [
     description:
       "Personal portfolio with dark/light theme, a typed Express API and a contact form that sends email through Nodemailer. Deployed on Vercel.",
     tech: ["React", "TypeScript", "Express", "Nodemailer", "Vercel"],
-    github: "https://github.com/RanjiRai",
+    github: "https://github.com/RanjiRai/portfolio.git",
   },
 ];
